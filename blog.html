@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html,body{
+        width: 100%;
+        height: 650px;
+      background: pink;
+      color: #fff;
+      
+    }
+    .heading{
+      text-align: center;
+      padding: 10px;
+    
+      background: #111;
+      }
+    h1{
+      font-weight: bold;
+      font-size: 3rem;
+      font-family: 'Times New Roman', Times, serif;
+      margin-bottom: 10px;
+    }
+    section{
+        height: 350px;
+        width: 100%;
+        background-color: aqua;
+    }
+    / .blog-container{
+      width: 800px;
+      margin: 20px 30px;
+      padding: 0px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+      gap: 50px;
+    }
+    .blog-card{
+      background: brown;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.4s ease;
+      
+      }
+      .blog-card:hover{
+        transform: translate(-9px);
+      }
+      .blog-card img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .content{
+        padding: 20px;
+        text-align: center;
+      }
+      .content .date{
+        font-size: 15px;
+        color: #fcf9f9;
+      }
+      .content h3{
+        margin: 10px 0;
+        font-size: 20px;
+      }
+      .content p{
+        font-size: 15px;
+        margin-bottom: 15px;
+        line-height: 1.5;
+      }
+      .content a{
+        text-decoration: none;
+        color: #fff;
+        background: #007bff;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 14px;
+      } 
+      /footer{
+        text-align: center;
+        padding: 20px;
+        background: #111;
+        color: #fff;
+        margin-top: 40px
+      }
+      @media(max-width: 600px){
+        .heading{
+          font-size: 30px;
+        }
+      }
+  </style>
+</head>
+
+<body>
+  <header class="heading">
+    <h1>My Blog</h1>
+    <p>Thoughts, tutorials and stories</p>
+  </header>
+  <section class="blog-container">
+    <div class="blog-card">
+    <img src= "3.png">
+    <div class="content">
+      <span class="date">jan 20, 2024</span>
+      <h3>How I started web development</h3>
+      <p>I started web development my journey with html & css.</p>
+      <a href="#">Read More</a>
+    </div>
+    </div>
+    
+    
+     <div class="blog-card">
+    <img src="4.png">
+    <div class="content">
+      <span class="date">jan 15, 2024</span>
+      <h3>Responsive Design Basics</h3>
+      <p>Responsive design helps websites look great on all devices. </p>
+      <a href="#">Read More</a>
+    </div>
+    </div>
+    
+       <div class="blog-card">
+    <img src="5.png">
+    <div class="content">
+      <span class="date">jan 10, 2024</span>
+      <h3>CSS tips for beginners</h3>
+      <p>Simple css tricks that can instantly improve your website design.</p>
+      <a href="#">Read More</a>
+    </div>
+    </div>
+    
+    <footer class="footer">
+      <p>© 2024 Nisha | All Rights reserved </p>
+    </footer>
+    
+  </section>
+</body>
+
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      background: linear-gradient(250deg, #ff7e5f, #feb47b);
+      
+    }
+    .contant {
+      padding: 50px 20px; 
+      text-align: center;
+      color: #fff;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    h1{
+      font-size: 50px;
+      font-family: 'Times New Roman', Times, serif;
+      margin-bottom: 50px;
+    }
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+      
+    }
+    .info{
+      background: #fff;
+      padding: 40px;
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: 10px 2px 10px 1px hwb(211 41% 19%) ;
+    }
+    .info p{
+      margin: 15px 0;
+      font-size: 18px;
+      color: #111;
+    }
+    .info i{
+      color: #007bff;
+      margin-right: 10px;
+    }
+    .icon a{
+      margin: 10px;
+      font-size: 25px;
+      color: #333;
+     transition: 0.3s
+    }
+    .icon a:hover{
+      color: #007bff;
+    }
+    .contantform{
+      background: white;
+      padding: 30px;
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: 10px 2px 10px 1px hwb(211 41% 19%); 
+     
+      border-color: hwb(211 0% 30%);
+    }
+    .contantform input,
+    .contantform textarea{
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .contantform textarea{
+      resize: none;
+      height: 120px;
+    }
+    button{
+    width: 100%;
+  padding: 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+    }
+    button:hover{
+      background: #0056b3;
+    }
+    #formmsg{
+      margin-top: 15px;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="contant">
+    <h1>Contact us</h1>
+    <div class="container">
+      <div  class="info">
+      <p><i class="fas fa-envelope"></i>   nisha@gmail.com</p>
+      <p><i class="fas fa-phone"></i>   +91 9876543210</p>
+       <p><i class="fas fa-location-dot"></i>   India</p>
+
+       <div class="icon">
+         <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+       </div>
+       </div>
+       
+       
+       
+       <form class="contantform" id="contactform">
+         <input type="text" placeholder=" Your name" id="name" required>
+         <input type="text" placeholder="email" id="your email" required>
+         <textarea placeholder="your message" id massage></textarea>
+         <button type="submit">Your message</button>
+         <p id="formmsg"></p>
+       </form>
+    </div>
+    
+  </section>
+</body>
+
+</html>

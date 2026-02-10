@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: linear-gradient(140deg,#ff7e5f, #feb47b);
+            background-size:100% ;
+        }
+        .service{
+            /* background-color: lightslategray; */
+            padding: 50px 20px;
+            background-size: 100%;
+            
+        }
+        /* .service-box{
+            background: fixed, red; 
+             background-size: cover; 
+        } */
+        /* .container{
+            width: 800px;
+            margin: auto;
+            /* text-align: center; */
+        /* }  */
+        h1{
+            font-size: 40px;
+            color: #232526;
+            margin-bottom: 5rem;
+            text-align: center;
+            margin-left: auto;
+        }
+        .service-box{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);   
+            gap: 50px;
+            margin-left: 5rem;
+        }
+        .card{
+            background: red;
+            padding: 20px;
+            border-radius: 20px;
+            transition: 0.4s;
+            box-shadow: 0 20px 30px rgba(0,0,0,0.9);
+        }
+        .card h3{
+            font-size: 25px;
+            margin-bottom: 10px;
+            color: rgb(63, 88, 141);
+        }
+        .card p{
+            font-size: 20px;
+            color: #222;
+        }
+        .card:hover{
+            transform: translate(-10px);
+            background: #007bff;
+            color: #fff;
+        }
+        .card:hover h3,
+        .card:hover p{
+            color: #fff;
+        }
+        @media(max-width:992px){
+            .service-box{
+                grid-template-columns: repeat(2,1f);
+            }
+        }
+        @media(max-width:600px){
+            .service-box{
+                grid-template-columns: 1fr;
+            }
+            .h1{
+                font-size: 25px;
+            }
+        }
+        
+     </style>
+
+</head>
+<body>
+    <section class="service">
+        <!-- <div class="container"> -->
+            <h1>OUR SERVICES</h1>
+        <!-- </div> -->
+
+        <div class="service-box">
+            <div class="card">
+                <h3>WEB DESIGN</h3>
+                <P>modern and responsive website  design using html,css and javascript.</P>
+            </div>
+
+            <div class="card">
+                <h3>GRAPHIC DESIGN</h3>
+                <P>Creative logo, banner and social media  designs.</P>
+            </div>
+
+            <div class="card">
+                <h3>DIGITAL MARKETING</h3>
+                <P>Graw your business with smart digital marketing.</P>
+            </div>
+
+            <div class="card">
+                <h3>WEB DEVELOPMENT</h3>
+                <P>Fast, secure and scalable web development solution.</P>
+            </div>
+
+             <div class="card">
+                <h3>SEO OPTIMIZATION </h3>
+                <P>Improve your website raking on search engines.</P>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link rel="stylesheet" href="about.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body{
+  /* background: linear-gradient(150deg,green, black); */
+  background-image: linear-gradient(90deg,#33ccff,#ff99cc),url(5.png);
+
+.about {
+  padding: 60px 20px;
+  
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.about-img {
+  flex: 1;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  color: #ebde26;
+  margin-bottom: 10px;
+}
+
+.about-content h4 {
+  font-size: 20px;
+  color: #40e693;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  font-size: 16px;
+  color: #e9dcdc;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<section class="about">
+  <div class="container">
+    
+    <div class="about-img">
+      <img src="1.png" alt="About Image">
+    </div>
+
+    <div class="about-content">
+      <h2>About Us</h2>
+      <h4>We Build Creative Websites</h4>
+      <p>
+        We are a passionate team focused on creating modern, responsive,
+        and user-friendly websites. Our goal is to help businesses grow
+        digitally with clean design and powerful functionality.
+      </p>
+      <p>
+        With years of experience in web design and development, we deliver
+        high-quality solutions tailored to your needs.
+      </p>
+      <a href="#" class="btn">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
